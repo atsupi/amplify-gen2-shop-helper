@@ -15,6 +15,15 @@ Vite + React (TypeScript) の洗練されたフロントエンド環境と、AWS
 - **リアルタイムデータ同期**: GraphQL (AWS AppSync) Subscription を活用した、モデルデータのリアルタイムな CRUD 操作。
 - **オーナーベースの認可制御**: ログインユーザー本人のみが自身のレコードにアクセスできる厳格なセキュリティルールの適用。
 
+## 📖 解説記事（Zenn）
+
+本リポジトリの設計意図・フロントエンドのテスト戦略・Amplify Gen1 からの移行ノウハウについては、以下の 2 本の Zenn 記事で詳しく解説しています。
+
+- **[Vite + React × AWS Amplify Gen2 設計 ― 楽観的UI・S3管理・Vitestテスト](https://zenn.dev/atsupi/articles/c71cebd28788e2)**
+  - `Schema` 型による End-to-End 型安全、楽観的 UI のロールバック、S3 一時ファイルのクリーンアップ、`vi.hoisted()` を用いた Vitest モックテスト戦略
+- **[Amplify Gen1→Gen2移行とDynamoDB設計 ― AWS CDK・AppSync・互換ラッパー](https://zenn.dev/atsupi/articles/33017e2b5e6679)**
+  - AWS CDK v2 ベースのバックエンド統合、DynamoDB Single-Table Design（複合主キー・GSI）、SDK v6 移行を局所化する互換ラッパー設計と本番化に向けた改善点
+
 ## 🛠️ 技術スタック
 
 ### フロントエンド
